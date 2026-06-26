@@ -17,7 +17,7 @@ private enum Command: String {
     case on
     case off
     case status
-}<F17>pn
+}
 
 private enum CLIError: Error, CustomStringConvertible {
     case unknownOption(String)
