@@ -249,9 +249,9 @@ private func loadConfigureDisplayEnabled() -> ConfigureDisplayEnabledFn {
     exit(1)
 }
 
-private func setDisplayEnabled(_ display: CGDirectDisplayID, _ enabled: Bool) {
-    let configureDisplayEnabled = loadConfigureDisplayEnabled()
+private let configureDisplayEnabled: ConfigureDisplayEnabledFn = loadConfigureDisplayEnabled()
 
+private func setDisplayEnabled(_ display: CGDirectDisplayID, _ enabled: Bool) {
     var config: CGDisplayConfigRef?
     let beginErr = CGBeginDisplayConfiguration(&config)
     guard beginErr == .success else {
