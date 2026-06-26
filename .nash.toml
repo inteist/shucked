@@ -1,0 +1,11 @@
+version = 1
+
+[[task]]
+id = "compile-display-toggle"
+title = "Compile display-toggle.swift"
+command = "swiftc display-toggle.swift -o display_toggle"
+
+[[task]]
+id = "deploy-display-toggle"
+title = "Deploy display_toggle to ~/dotconfig/bin"
+command = "mv display_toggle ~/dotconfig/bin/"
