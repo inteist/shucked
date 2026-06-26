@@ -1,11 +1,11 @@
 version = 1
 
 [[task]]
-id = "compile-display-toggle"
-title = "Compile display-toggle.swift"
-command = "swiftc display-toggle.swift -o display_toggle"
+id = "compile-shucked"
+title = "Compile shucked.swift"
+command = "swiftc shucked.swift -o shucked"
 
 [[task]]
-id = "deploy-display-toggle"
-title = "Deploy display_toggle to ~/dotconfig/bin"
-command = "mv display_toggle ~/dotconfig/bin/"
+id = "deploy-shucked"
+title = "Deploy shucked to ~/dotconfig/bin"
+command = "mv shucked ~/dotconfig/bin/"

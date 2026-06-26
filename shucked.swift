@@ -1,13 +1,13 @@
 #!/usr/bin/env swift
-// display-toggle.swift
-// Compile: swiftc display-toggle.swift -o display_toggle
-// Usage:   ./display_toggle [toggle|on|off|status] [--display-id <id>]
+// shucked.swift
+// Compile: swiftc shucked.swift -o shucked
+// Usage:   ./shucked [toggle|on|off|status] [--display-id <id>]
 
 import CoreGraphics
 import Darwin   // dlopen / dlsym
 import Foundation
 
-private let toolName = "display_toggle"
+private let toolName = "shucked"
 private let toolVersion = "0.0.1"
 
 // ── CLI ──────────────────────────────────────────────────────────────────────
@@ -212,7 +212,7 @@ private func helpText(_ executable: String) -> String {
 
     NOTES:
       The built-in display can disappear from macOS display lists while disabled.
-      This tool saves the last visible built-in display ID in ~/.display_toggle_builtin_id
+      This tool saves the last visible built-in display ID in ~/.shucked_builtin_id
       and falls back to display ID 1 for recovery when no saved ID exists.
     """
 }
@@ -276,7 +276,7 @@ private func setDisplayEnabled(_ display: CGDirectDisplayID, _ enabled: Bool) {
 // ── Display helpers ──────────────────────────────────────────────────────────
 
 private let displayIDStoreURL = FileManager.default.homeDirectoryForCurrentUser
-    .appendingPathComponent(".display_toggle_builtin_id")
+    .appendingPathComponent(".shucked_builtin_id")
 
 private enum DisplayIDSource {
     case override
