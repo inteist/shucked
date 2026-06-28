@@ -1,4 +1,8 @@
-# Shucked 🦪
+<p align="center">
+  <img src="shucked.png" alt="Shucked Logo" width="400">
+</p>
+
+# Shucked
 
 `shucked` is a lightweight macOS command-line utility written in Swift that allows you to programmatically toggle your Macbook's built-in display on or off.
 
